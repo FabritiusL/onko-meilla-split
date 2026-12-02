@@ -10,7 +10,6 @@ lke07.3ABI HHu	25	leaa05 RWe	9	lhi12.ABI SHi	22	lena06.1 RWe	24	lena06.7 RWe	16
 lbi02+03.5ef POj	33	lbi05.1fe ARa	25	lfy10.2ABI JMa	19	lena03.6 PSk	32	lena06.4 RKo	17
 		lbi01.7ef CFr	27	lena06.3 PSk	20			lbi01.3f ARa	26
 		lop02.5 PKa	26						`;
-
 // Copy range B27:K38 from the Sheets  here
 let normal = `lyh05.3ABI VKo	21	lli01.3fe PBo	28	lmaa12.3f EHä	29	lmaa02+04.4f AMä	29	lli01.7ef JWi	27
 lte01.5ef OVi	23	lli01.1fe ALa	26	lmaa02+04.6ef PRu	22	lmaa02+04.2f HNo	24	lku01.6ef KEs	28
@@ -24,7 +23,6 @@ lena06.1 RWe	24	lop02.9 KMa	10	lena06.6 PAu	21	lbi02+03.5ef POj	33	lfy01+02.4f J
 lena03.6 PSk	32	lop02.2 SRa	17	lena07.5 RKo	34	lfy10.3ABI JMa	20	lfi02.3f LLa	32
 				lbi07.3ABI POj	2				
 									`;
-
 /**
  * Transposes the given array, swapping columns and rows.
  * @template T
