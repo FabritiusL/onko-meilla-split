@@ -1,29 +1,29 @@
 // Copy range B12:K22 from the Sheets here
-let split = `läi10.1ABI HTe	29	lyh03.6fe ATa	26	lrub01+02.3 APa	27	lmaa06.4f/lmaa09.4f NNu	31	lmaa10.1f EHä	34
-läi01.6 STa	22	ls208 MAl	21	lrub01+02.1 MPa	26	lmaa10.3f HNo	29	lmaa06.5f/lmaa09.5f NNu	29
-läi01.1 JJu	21	lrub01+02.4 TNu	28	lrua01+02 MiV	14	lhi03.4fe SHi	30	läi08.3 HTe	28
-lyh03.4fe VKo	29	lhi03.2f SHi	27	läi10.6ABI HTe	29	lhi02.2f ATa	31	lyh03.2fe VKo	31
-lte01.1f ALa	31	lfy06.2fe JMa	21	läi08.5 JJu	28	lge01.3f MMe	32	lue02.1f NMä	31
-lena01+02.4 PSk	22	lena01+02.6 RKo	28	läi05.3 MHe	30	lfy08.2fe JMa	23	lsab207/lsab309 JSn	12
-ls201 MAl	26	lraa03 OVi	15	läi02+06.4 STa	23	lfi02.6ef LLa	30	lrub04.5 TNu	22
-lrub01+02.5 PAu	30	lps03.2ef LLa	29	lena05.2 PAu	29	lena05.5 MHu	28	lrua07 PAu	12
-lrub01+02.2 MPa	31	lmaa17.fe AMä	9	lfy09.e MSl	6	lena01+02.3 RKo	25	lena05.4 RKo	29
-lmab09.1f EMa	27			lfy08.3fe JMa	18	lsaa07 JSn	8	lbi01.5fe POj	26
-				lena05.1 PSk	31				`;
+let split = `lmaa02+04.4f AMä	29	läi11.5ABI TLy	27	lyh02.4f ATa	28	lyh05.3ABI VKo	21	läi10.4ABI JJu	28
+lmaa02+04.2f HNo	24	lsaa05 JSn	12	lyh02.2f VKo	32	lte01.5ef OVi	23	lte01.2f ALa	34
+lmab10.1ABI EMa	27	ls215.o2 MAl	14	lrub05.1 MPa	30	lps01.3f MiV	30	lrub05.5 TNu	28
+lmaa14.1ABI EHä	28	lrub09.4ABI MPa	14	lps07.1ABI LLa	17	lps01.1f LLa	31	lrua09.2ABI PAu	12
+lmaa06.4f NNu	29	lps04.2fe LLa	26	lps01.4f MiV	30	lhi02.6ef SHi	28	lmaa14.3ABI AMä	29
+läi11.4ABI JJu	26	lfy06.1fe JMa	26	lmab02.1f EMa	24	lhi02.3f ATa	31	lmaa12.2f HNo	22
+läi10.2ABI HTe	22	lfy01+02.6ef MSl	26	lmaa02+04.1f NNu	28	lena06.2 PAu	24	lfy01+02.2f EHy	26
+lke07.3ABI HHu	25	leaa05 RWe	9	lhi12.ABI SHi	22	lena06.1 RWe	24	lena06.7 RWe	16
+lbi02+03.5ef POj	33	lbi05.1fe ARa	25	lfy10.2ABI JMa	19	lena03.6 PSk	32	lena06.4 RKo	17
+		lbi01.7ef CFr	27	lena06.3 PSk	20			lbi01.3f ARa	26
+		lop02.5 PKa	26						`;
 
 // Copy range B27:K38 from the Sheets  here
-let normal = `lmaa06.4f/lmaa09.4f NNu	31	lmaa03.2f HNo	26	lmab09.2f NNu	26	läi10.1ABI HTe	29	lli01.2fe RKi	26
-lfy08.2fe JMa	23	läi02+06.3 MHe	33	lmaa10.4f AMä	19	läi01.6 STa	22	lku01.4f EPe	25
-lmaa10.3f HNo	29	lke03.3fe HHu	28	lke06.1fe HHu	22	läi01.1 JJu	21	lke01+02.6ef HHu	26
-lhi03.4fe SHi	30	lke03.2fe EMa	27	lps01.5ef LLa	29	lyh03.4fe VKo	29	lmu01.3e TTu	26
-lhi02.2f ATa	31	lsab203/lsab305 JSn	8	lrub01+02.6 TNu	30	lte01.1f ALa	31	lmu01.1e MMc	27
-lge01.3f MMe	32	läi08.4 HTe	25	lte01.6ef OVi	28	lena01+02.4 PSk	22	lmaa06.3f/lmaa09.3f PRu	22
-lfi02.6ef LLa	30	läi06.1/läi07.1 JJu	11	lss201.1+2 MAl	6	ls201 MAl	26	lmab04.2f JMa	26
-lena05.5 MHu	28	lrab203/lrab305 IWi	4	lyh03.3fe VKo	19	lrub01+02.5 PAu	30	lhi03.5ef ATa	31
-lena01+02.3 RKo	25	lena01+02.5 MHu	28	lyh01.2f ATa	31	lrub01+02.2 MPa	31	lfy01+02.7ef MSl	26
-lsaa07 JSn	8	lena01+02.1 PAu	27	lfi02.5ef EHä	29	lmab09.1f EMa	27	let02.1f LVä	27
-				lhi02.4f SHi	24
-				leaa07/leab207/leab309 SaT	14				`;
+let normal = `lyh05.3ABI VKo	21	lli01.3fe PBo	28	lmaa12.3f EHä	29	lmaa02+04.4f AMä	29	lli01.7ef JWi	27
+lte01.5ef OVi	23	lli01.1fe ALa	26	lmaa02+04.6ef PRu	22	lmaa02+04.2f HNo	24	lku01.6ef KEs	28
+lps01.3f MiV	30	lke04.2fe HHu	28	lmaa02+04.5f AMä	27	lmab10.1ABI EMa	27	lku01.5f EPe	26
+lps01.1f LLa	31	lke01+02.5fe EMa	26	lmaa02+04.3f HNo	27	lmaa14.1ABI EHä	28	lke01+02.1f HHu	26
+lhi02.6ef SHi	28	lku01.2f EPe	25	läi11.3ABI JJu	28	lmaa06.4f NNu	29	lyh02.6ef ATa	33
+lhi02.3f ATa	31	lmu01.4e TTu	24	läi11.1ABI HTe	21	läi11.4ABI JJu	26	lsaa09.ABI/lsab209.ABI/lsab310.ABI JSn	20
+lfy10.3ABI JMa	20	lmaa14.4ABI AMä	20	läi10.3ABI TLy	27	läi10.2ABI HTe	22	lrub09.3ABI MPa	19
+lena06.2 PAu	24	lmaa12.1f HNo	29	läi02+06.2 MHe	26	lke07.3ABI HHu	25	lhi02.1f SHi	28
+lena06.1 RWe	24	lop02.9 KMa	10	lena06.6 PAu	21	lbi02+03.5ef POj	33	lfy01+02.4f JMa	25
+lena03.6 PSk	32	lop02.2 SRa	17	lena07.5 RKo	34	lfy10.3ABI JMa	20	lfi02.3f LLa	32
+				lbi07.3ABI POj	2
+									`;
 
 /**
  * Transposes the given array, swapping columns and rows.
